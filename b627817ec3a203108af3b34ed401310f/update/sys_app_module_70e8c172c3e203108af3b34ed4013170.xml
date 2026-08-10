@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Item Desejado">f8e8c172c3e203108af3b34ed4013167</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Item Desejados</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1584310_wish_l_0_item_desejado</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1584310_wish_l_0.item_desejado_user</roles>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 14:11:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>70e8c172c3e203108af3b34ed4013170</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Item Desejados</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Wish List" source="x_1584310_wish_l_0">b627817ec3a203108af3b34ed401310f</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Wish List">b627817ec3a203108af3b34ed401310f</sys_scope>
+        <sys_update_name>sys_app_module_70e8c172c3e203108af3b34ed4013170</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 14:11:00</sys_updated_on>
+        <timeline_page/>
+        <title>Item Desejados</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

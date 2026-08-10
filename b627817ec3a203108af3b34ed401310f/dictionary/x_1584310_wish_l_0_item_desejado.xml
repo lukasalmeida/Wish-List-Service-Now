@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6ab74dbec3a203108af3b34ed4013189" label="Item Desejado" max_length="40" name="x_1584310_wish_l_0_item_desejado" type="collection">
+        <element display="true" label="Solicitante" max_length="32" name="solicitante" reference="sys_user" type="reference"/>
+        <element label="Item" max_length="125" name="item" type="string"/>
+        <index name="index">
+            <element name="solicitante"/>
+        </index>
+    </element>
+</database>
