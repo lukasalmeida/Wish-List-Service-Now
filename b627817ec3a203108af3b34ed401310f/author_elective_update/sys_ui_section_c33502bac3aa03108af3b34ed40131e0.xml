@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New Section" section_id="c33502bac3aa03108af3b34ed40131e0" sys_domain="global" table="x_1584310_wish_l_0_item_desejado" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>url</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-10 18:34:41</sys_created_on>
+            <sys_id>db3542bac3aa03108af3b34ed401315a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New Section" display_value="New Section" name="x_1584310_wish_l_0_item_desejado" sys_domain="global" view="Default view">c33502bac3aa03108af3b34ed40131e0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-10 18:34:41</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New Section</caption>
+            <header>false</header>
+            <name>x_1584310_wish_l_0_item_desejado</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-08-10 18:34:40</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c33502bac3aa03108af3b34ed40131e0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1584310_wish_l_0_item_desejado</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Wish List" source="x_1584310_wish_l_0">b627817ec3a203108af3b34ed401310f</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Wish List">b627817ec3a203108af3b34ed401310f</sys_scope>
+            <sys_update_name>sys_ui_section_c33502bac3aa03108af3b34ed40131e0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-08-10 18:34:40</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Wish List">b627817ec3a203108af3b34ed401310f</application>
+        <file_path/>
+        <instance_id>0650424c3b600790a36804e0b5e45abe</instance_id>
+        <instance_name>dev390208</instance_name>
+        <name>sys_ui_section_c33502bac3aa03108af3b34ed40131e0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New Section" section_id="c33502bac3aa03108af3b34ed40131e0" sys_domain="global" table="x_1584310_wish_l_0_item_desejado" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>url</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 18:34:41</sys_created_on><sys_id>db3542bac3aa03108af3b34ed401315a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New Section" display_value="New Section" name="x_1584310_wish_l_0_item_desejado" sys_domain="global" view="Default view">c33502bac3aa03108af3b34ed40131e0</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 18:34:41</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New Section</caption><header>false</header><name>x_1584310_wish_l_0_item_desejado</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-08-10 18:34:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c33502bac3aa03108af3b34ed40131e0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1584310_wish_l_0_item_desejado</sys_name><sys_overrides/><sys_package display_value="Wish List" source="x_1584310_wish_l_0">b627817ec3a203108af3b34ed401310f</sys_package><sys_policy/><sys_scope display_value="Wish List">b627817ec3a203108af3b34ed401310f</sys_scope><sys_update_name>sys_ui_section_c33502bac3aa03108af3b34ed40131e0</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-08-10 18:34:40</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>1444166527</payload_hash>
+        <record_name>Item Desejado</record_name>
+        <reverted_from/>
+        <source>8772197ec3a203108af3b34ed4013105</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 18:34:41</sys_created_on>
+        <sys_id>df3542bac3aa03108af3b34ed401315d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19fecf49ad70000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 18:34:41</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>933542ba0daa031097580afae30bc75d</update_guid>
+        <update_guid_history>933542ba0daa031097580afae30bc75d:1444166527</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-10 18:36:00</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>42f6ad438b11474b86c6e0ad5b3b9881</sys_id>
+        <sys_metadata>c33502bac3aa03108af3b34ed40131e0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New Section</sys_name>
+        <sys_package display_value="Wish List" source="x_1584310_wish_l_0">b627817ec3a203108af3b34ed401310f</sys_package>
+        <sys_parent display_value="Item Desejado">6ab74dbec3a203108af3b34ed4013189</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Wish List">b627817ec3a203108af3b34ed401310f</sys_scope>
+        <sys_scope_delete display_value="">1a0fada9f87d4946b36d81862d2d3621</sys_scope_delete>
+        <sys_update_name>sys_ui_section_c33502bac3aa03108af3b34ed40131e0</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_c33502bac3aa03108af3b34ed40131e0">df3542bac3aa03108af3b34ed401315d</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-10 18:36:00</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
